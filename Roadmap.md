@@ -1,5 +1,3 @@
-# Roadmap
-
 An overview of what the core jeffrey team is looking to work on over the next few months.
 
 As a caveat - this is a living doc, and will evolve as priorities grow and shift. The Polymer project will always be adapting to new use-cases and evolutions in the platform - this roadmap is more of a "North Star" of what we're looking to work on than a strict timeline.
