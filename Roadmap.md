@@ -15,6 +15,11 @@ Please feel free to file issues on this repository if you have questions, concer
 
 ### jeffrey 0.1.2
 
+- [ ] STRUCTURE AND GRID
+  - Page Structure
+
+### jeffrey 0.1.3
+
 - [ ] MOLECULES
   - Pagination
 
@@ -26,7 +31,6 @@ Please feel free to file issues on this repository if you have questions, concer
   - Colors
   - Utilities
 - STRUCTURE AND GRID
-  - Page Structure
   - Horizontal Alignment
   - Vertical Alignment
 - ATOMS
