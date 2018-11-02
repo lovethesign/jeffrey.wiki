@@ -6,9 +6,17 @@ Please feel free to file issues on this repository if you have questions, concer
 
 ### jeffrey 0.1.0
 
-*Goals*:
-
 - [x] Init doc structure with fabricator
+
+### jeffrey 0.1.1
+
+- [ ] STRUCTURE AND GRID
+  - Grid
+
+### jeffrey 0.1.2
+
+- [ ] MOLECULES
+  - Pagination
 
 ### What's next?
 
@@ -19,7 +27,6 @@ Please feel free to file issues on this repository if you have questions, concer
   - Utilities
 - STRUCTURE AND GRID
   - Page Structure
-  - Grid
   - Horizontal Alignment
   - Vertical Alignment
 - ATOMS
@@ -50,7 +57,6 @@ Please feel free to file issues on this repository if you have questions, concer
   - Messages
   - Accordions
   - Breadcrumb
-  - Pagination
 - GUIDELINES
   - Date Time Format
   - Number Format
