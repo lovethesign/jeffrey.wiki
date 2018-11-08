@@ -1,1 +1,0 @@
-[jeffrey](https://lovethesign.github.io/jeffrey/)
